@@ -1,5 +1,12 @@
 [
     {
+        "name_server": "SPARDA",
+        "owner": "devsparda",
+        "license_key": "8F2A-K9XQ-3MPL-7ZDW",
+        "is_monthly": 0,
+        "date_expired": "0/0/0"
+    },
+    {
         "name_server": "Alfa",
         "owner": "Alfa",
         "license_key": "2Z3X-4C5V-6B7N-8M9A"
@@ -328,12 +335,5 @@
         "name_server": "Renascidos",
         "owner": "jp9w",
         "license_key": "crdb-nK66-09N9-7bxF"
-    },
-    {
-        "name_server": "SPARDA",
-        "owner": "devsparda",
-        "license_key": "8F2A-K9XQ-3MPL-7ZDW",
-        "is_monthly": 0,
-        "date_expired": "01/10/2026"
-    }
+    }    
 ]
