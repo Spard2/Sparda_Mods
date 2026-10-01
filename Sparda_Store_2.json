@@ -333,5 +333,12 @@
         "name_server": "Renascidos",
         "owner": "jp9w",
         "license_key": "crdb-nK66-09N9-7bxF"
+    },
+    {
+        "name_server": "ServidorTesteAutomacao",
+        "owner": "usuario_teste_seguro",
+        "license_key": "TEST-SAFE-MERGE-9999",
+        "is_monthly": 0,
+        "date_expired": "01/10/2026"
     }
 ]
