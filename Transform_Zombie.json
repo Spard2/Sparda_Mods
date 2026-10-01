@@ -5,5 +5,89 @@
         "license_key": "NS2A-MXDC-PQSB-6HXJ",
         "is_monthly": 0,
         "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Warpath",
+        "owner": "__linux__",
+        "license_key": "MX97-8ZDW-3KQL-FPA2",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "DayZ Apocalypse",
+        "owner": "Sparda",
+        "license_key": "97MX-ZDW8-KQL3-FPA7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Brasil Vanilla+",
+        "owner": "woagamer",
+        "license_key": "W5KR-2NJP-8QVT-4MXD",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RecomeçoZ",
+        "owner": "nunesdev.",
+        "license_key": "WQ1E-RT2Y-UI3O-PA4S",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RenascerZ",
+        "owner": "Sparda",
+        "license_key": "G1H2-J3K4-L5M6-N7B8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "favelaz",
+        "owner": "favelazoficial",
+        "license_key": "T7Y2-U8I3-O4P5-A6S9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "roundz",
+        "owner": "Sparda",
+        "license_key": "P1O2-I3U4-Y5T6-R7E8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Raccoon",
+        "owner": "blackskullog",
+        "license_key": "O9P8-A7S6-D5F4-G3H2",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "SAVAGE.PRO",
+        "owner": "gomessp",
+        "license_key": "M1N2-B3V4-C5X6-Z7A8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Battle Z",
+        "owner": "_.etc._",
+        "license_key": "R1T2-Y3U4-I5O6-P7A8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "ShadowHunter",
+        "owner": "mariepopis",
+        "license_key": "X2Z3-A4Q5-W6S7-E8D9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "PERIMETRO Z",
+        "owner": "reinaldojrc7",
+        "license_key": "7109-GRn4-DsKy-D2cV",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
     }
 ]
