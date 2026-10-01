@@ -333,7 +333,7 @@
         "name_server": "SPARDA",
         "owner": "devsparda",
         "license_key": "8F2A-K9XQ-3MPL-7ZDW",
-        "is_monthly": 1,
-        "date_expired": "31/10/2026"
+        "is_monthly": 0,
+        "date_expired": "01/10/2026"
     }
 ]
