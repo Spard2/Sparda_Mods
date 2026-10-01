@@ -1,2 +1,9 @@
-[    
+[
+    {
+        "name_server": "SPARDA",
+        "owner": "devsparda",
+        "license_key": "FSV9-62FQ-X838-L4BQ",
+        "is_monthly": 0,
+        "date_expired": "01/10/2026"
+    }
 ]
