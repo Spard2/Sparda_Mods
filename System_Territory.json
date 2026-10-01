@@ -5,5 +5,89 @@
         "license_key": "NS2A-MXDC-PQSB-6HXJ",
         "is_monthly": 0,
         "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "UTOPIA",
+        "owner": "oconstrutor",
+        "license_key": "Z1LP-8QWA-3KMX-9F2D",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "[BRLS] BRASIL",
+        "owner": "lusca.lusca",
+        "license_key": "M9XA-2FPL-K8WQ-3ZD7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RuinaZ",
+        "owner": "ericfelipe",
+        "license_key": "A2FP-9ZDW-K3XM-8QL7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Extinçãoz",
+        "owner": "lordryu96",
+        "license_key": "L8QA-3ZDW-K9MX-2FP7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "The Last Day",
+        "owner": "beto1814",
+        "license_key": "K8QL-3ZDW-7FPA-2MX9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Apex",
+        "owner": "h.6626",
+        "license_key": "SD7G-HJKL-Q3ER-TYU9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "STALKERZ",
+        "owner": "dev_kemp",
+        "license_key": "1O2P-3A4S-5D6F-7G8H",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RedZoneZ",
+        "owner": "jaques2024",
+        "license_key": "9L8K-7J6H-5G4F-3D2S",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "FronteiraZ",
+        "owner": "nathanff99",
+        "license_key": "X1Z2-A3Q4-W5S6-E7D8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "LegiaoZ",
+        "owner": "fabaobr1",
+        "license_key": "A2S3-D4F5-G6H7-J8K9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "DISTRITO-Z",
+        "owner": "umbrella_floripa",
+        "license_key": "C2V3-B4N5-M6K7-J8H9",
+        "is_monthly": 1,
+        "date_expired": "10/10/2026"
+    },
+    {
+        "name_server": "OmegaZ",
+        "owner": "f4nt4sm44",
+        "license_key": "zdhS-8Q5L-A2eB-T5n7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
     }
 ]
