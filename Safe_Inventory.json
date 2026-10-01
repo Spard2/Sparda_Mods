@@ -5,5 +5,68 @@
         "license_key": "NS2A-MXDC-PQSB-6HXJ",
         "is_monthly": 0,
         "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Extinçãoz",
+        "owner": "lordryu96",
+        "license_key": "L8QA-3ZDW-K9MX-2FP7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "ZonaZ",
+        "owner": "Sparda",
+        "license_key": "ZDW8-MX97-KQL3-FPA5",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "legadoz",
+        "owner": "mcgambr",
+        "license_key": "QL83-MX97-ZDW8-FPA6",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "ArenaZ",
+        "owner": "coyot0379",
+        "license_key": "SLfb-D1QC-LlT6-Er56",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "ORDEMZ",
+        "owner": "admordemz",
+        "license_key": "KQL8-3ZDW-MX97-FPA4",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "STALKERZ",
+        "owner": "dev_kemp",
+        "license_key": "1O2P-3A4S-5D6F-7G8H",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "DANONINHO Z",
+        "owner": "Sparda",
+        "license_key": "8J7K-6L5M-4N3B-2V1C",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Barbaros",
+        "owner": "gedeon8411",
+        "license_key": "4R5T-6Y7U-8I9O-0PAQ",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "[BRLS] BRASIL",
+        "owner": "lusca.lusca",
+        "license_key": "M9XA-2FPL-K8WQ-3ZD7",
+        "is_monthly": 1,
+        "date_expired": "30/10/2026"
     }
 ]
