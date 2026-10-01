@@ -5,5 +5,26 @@
         "license_key": "NS2A-MXDC-PQSB-6HXJ",
         "is_monthly": 0,
         "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Malvinas 1982",
+        "owner": "d1strada",
+        "license_key": "Q7XK-2M9L-A8FP-W3DZ",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RecomeçoZ",
+        "owner": "nunesdev.",
+        "license_key": "WQ1E-RT2Y-UI3O-PA4S",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "RenascerZ",
+        "owner": "Sparda",
+        "license_key": "G1H2-J3K4-L5M6-N7B8",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
     }
 ]
