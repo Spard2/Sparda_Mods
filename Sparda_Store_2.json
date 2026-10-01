@@ -335,10 +335,10 @@
         "license_key": "crdb-nK66-09N9-7bxF"
     },
     {
-        "name_server": "ServidorOriginal",
+        "name_server": "ServidorAtualizado",
         "owner": "DonoOriginal",
         "license_key": "TEST-KEY-UPDATE-1",
-        "is_monthly": 0,
-        "date_expired": "01/01/2026"
+        "is_monthly": 1,
+        "date_expired": "15/12/2026"
     }
 ]
