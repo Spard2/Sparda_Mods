@@ -5,5 +5,33 @@
         "license_key": "NS2A-MXDC-PQSB-6HXJ",
         "is_monthly": 0,
         "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "[BRLS] BRASIL",
+        "owner": "lusca.lusca",
+        "license_key": "M9XA-2FPL-K8WQ-3ZD7",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "Impuros",
+        "owner": "rato_russo900",
+        "license_key": "3E4R-5T6Y-7U8I-9OPA",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "LIBERTZ",
+        "owner": "crowley.",
+        "license_key": "L2K3-J4H5-G6F7-D8S9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
+    },
+    {
+        "name_server": "ShadowHunter",
+        "owner": "mariepopis",
+        "license_key": "X2Z3-A4Q5-W6S7-E8D9",
+        "is_monthly": 0,
+        "date_expired": "02/10/2026"
     }
 ]
