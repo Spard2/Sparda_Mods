@@ -1,12 +1,5 @@
 [
     {
-        "name_server": "SPARDA",
-        "owner": "devsparda",
-        "license_key": "NS2A-MXDC-PQSB-6HXJ",
-        "is_monthly": 0,
-        "date_expired": "02/10/2026"
-    },
-    {
         "name_server": "RuinaZ",
         "owner": "ericfelipe",
         "license_key": "A2FP-9ZDW-K3XM-8QL7",
