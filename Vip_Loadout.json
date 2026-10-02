@@ -222,5 +222,12 @@
         "license_key": "crdb-nK66-09N9-7bxF",
         "is_monthly": 1,
         "date_expired": "25/10/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "devsparda",
+        "license_key": "NS2A-MXDC-PQSB-6HXJ",
+        "is_monthly": 1,
+        "date_expired": "01/11/2026"
     }
 ]
