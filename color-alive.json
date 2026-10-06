@@ -75,5 +75,12 @@
         "license_key": "AX5E-FG4K-LM9Q-RS1V",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "RuinaZ",
+        "owner": "ericfelipe",
+        "license_key": "A2FP-9ZDW-K3XM-8QL7",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
