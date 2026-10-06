@@ -7,19 +7,19 @@
         "date_expired": "06/10/2026"
     },
     {
-        "name_server": "Malvinas 1982",
-        "owner": "d1strada",
-        "license_key": "Q7XK-2M9L-A8FP-W3DZ",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "[BRLS] BRASIL",
         "owner": "lusca.lusca",
         "license_key": "M9XA-2FPL-K8WQ-3ZD7",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
     },
+    {
+        "name_server": "Malvinas 1982",
+        "owner": "d1strada",
+        "license_key": "Q7XK-2M9L-A8FP-W3DZ",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
+    },   
     {
         "name_server": "RuinaZ",
         "owner": "ericfelipe",
