@@ -131,5 +131,12 @@
         "license_key": "M9XA-2FPL-K8WQ-3ZD7",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "Apex",
+        "owner": "h.6626",
+        "license_key": "SD7G-HJKL-Q3ER-TYU9",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
