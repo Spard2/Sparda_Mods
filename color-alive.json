@@ -117,5 +117,12 @@
         "license_key": "4XCV-BN2K-LPOI-UY0R",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "OBLIVIONZ",
+        "owner": "admoblivion",
+        "license_key": "7ZDW-K2MX-9FPA-3QL8",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
