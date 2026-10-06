@@ -124,5 +124,12 @@
         "license_key": "7ZDW-K2MX-9FPA-3QL8",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "[BRLS] BRASIL",
+        "owner": "lusca.lusca",
+        "license_key": "M9XA-2FPL-K8WQ-3ZD7",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
