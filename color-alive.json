@@ -138,5 +138,12 @@
         "license_key": "SD7G-HJKL-Q3ER-TYU9",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "DARKNESS",
+        "owner": "thedark",
+        "license_key": "0s3B-9hjJ-iy2a-V6c3",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
