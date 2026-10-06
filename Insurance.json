@@ -89,14 +89,7 @@
         "license_key": "8H7G-6F5E-4D3C-2B1A",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
-    },
-    {
-        "name_server": "SKYNET",
-        "owner": "jhonwinchestertv",
-        "license_key": "1A2B-3C4D-5E6F-7G8H",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
+    },    
     {
         "name_server": "Brasil Vanilla+",
         "owner": "woagamer",
