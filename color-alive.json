@@ -47,5 +47,12 @@
         "license_key": "Z8X1-C2V3-B4N5-M6Q7",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "PERIMETRO Z",
+        "owner": "reinaldojrc7",
+        "license_key": "7109-GRn4-DsKy-D2cV",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
