@@ -89,5 +89,12 @@
         "license_key": "X1Z2-A3Q4-W5S6-E7D8",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "RenascidosZ",
+        "owner": "gamermassarioli",
+        "license_key": "8H7G-6F5E-4D3C-2B1A",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
