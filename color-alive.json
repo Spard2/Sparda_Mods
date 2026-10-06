@@ -54,5 +54,12 @@
         "license_key": "7109-GRn4-DsKy-D2cV",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "DIA-Z",
+        "owner": "edudiasr",
+        "license_key": "A1B2-C3D4-E5F6-G7H8",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
