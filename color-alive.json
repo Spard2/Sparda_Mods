@@ -19,5 +19,12 @@
         "license_key": "1O2P-3A4S-5D6F-7G8H",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "EXILIOZ",
+        "owner": "indio29",
+        "license_key": "A9S8-D7F6-G5H4-J3K2",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
     }
 ]
