@@ -453,5 +453,12 @@
         "license_key": "zdhS-8Q5L-A2eB-T5n7",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "roodhb",
+        "license_key": "G8RS-KQNP-QTGT-9N62",
+        "is_monthly": 0,
+        "date_expired": "08/10/2026"
     }
 ]
