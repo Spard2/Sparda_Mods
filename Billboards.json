@@ -110,5 +110,12 @@
         "license_key": "zdhS-8Q5L-A2eB-T5n7",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "Cliente-0969",
+        "license_key": "NA8E-KXE5-EL57-RHLL",
+        "is_monthly": 0,
+        "date_expired": "10/10/2026"
     }
 ]
