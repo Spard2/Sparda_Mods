@@ -89,5 +89,12 @@
         "license_key": "7109-GRn4-DsKy-D2cV",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "RenascerZ",
+        "owner": "nunesdev.",
+        "license_key": "AL6A-GUBD-ZAM4-6M85",
+        "is_monthly": 0,
+        "date_expired": "11/10/2026"
     }
 ]
