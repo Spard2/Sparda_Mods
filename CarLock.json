@@ -106,6 +106,13 @@
     },
     {
         "name_server": "RecomeçoZ",
+        "owner": "nunesdev.",
+        "license_key": "WQ1E-RT2Y-UI3O-PA4S",
+        "is_monthly": 0,
+        "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "RecomeçoZ",
         "owner": "Sparda",
         "license_key": "WQ1E-RT2Y-UI3O-PA4S",
         "is_monthly": 0,
