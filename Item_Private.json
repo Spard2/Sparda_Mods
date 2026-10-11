@@ -131,5 +131,12 @@
         "license_key": "O2I3-U4Y5-T6R7-E8W9",
         "is_monthly": 0,
         "date_expired": "06/10/2026"
+    },
+    {
+        "name_server": "RenascerZ",
+        "owner": "nunesdev.",
+        "license_key": "AL6A-GUBD-ZAM4-6M85",
+        "is_monthly": 0,
+        "date_expired": "11/10/2026"
     }
 ]
