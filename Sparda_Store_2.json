@@ -503,5 +503,12 @@
         "license_key": "LAN8-GEXA-UXGP-626J",
         "is_monthly": 1,
         "date_expired": "10/11/2026"
+    },
+    {
+        "name_server": "SPARDA 2",
+        "owner": "devsparda",
+        "license_key": "ELY2-NWTQ-BE5S-85N3",
+        "is_monthly": 0,
+        "date_expired": "12/10/2026"
     }
 ]
