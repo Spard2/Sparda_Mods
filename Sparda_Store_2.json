@@ -482,5 +482,12 @@
         "license_key": "ELY2-NWTQ-BE5S-85N3",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
+    },
+    {
+        "name_server": "TEST 2",
+        "owner": "Cliente-5444",
+        "license_key": "V9D4-S8RT-FZSH-NBTK",
+        "is_monthly": 0,
+        "date_expired": "11/10/2026"
     }
 ]
