@@ -341,5 +341,12 @@
         "license_key": "QRCL-99AM-8574-YETY",
         "is_monthly": 1,
         "date_expired": "10/11/2026"
+    },
+    {
+        "name_server": "RenascerZ",
+        "owner": "nunesdev.",
+        "license_key": "AL6A-GUBD-ZAM4-6M85",
+        "is_monthly": 0,
+        "date_expired": "11/10/2026"
     }
 ]
