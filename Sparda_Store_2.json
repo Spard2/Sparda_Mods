@@ -472,13 +472,6 @@
         "date_expired": "08/11/2026"
     },
     {
-        "name_server": "TEST 2",
-        "owner": "Sparda",
-        "license_key": "V9D4-S8RT-FZSH-NBTK",
-        "is_monthly": 0,
-        "date_expired": "11/10/2026"
-    },
-    {
         "name_server": "SPARDA",
         "owner": "devsparda",
         "license_key": "8F2A-K9XQ-3MPL-7ZDW",

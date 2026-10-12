@@ -1,12 +1,5 @@
 [
     {
-        "name_server": "SPARDA",
-        "owner": "devsparda",
-        "license_key": "NS2A-MXDC-PQSB-6HXJ",
-        "is_monthly": 0,
-        "date_expired": "02/10/2026"
-    },
-    {
         "name_server": "[BRLS] BRASIL",
         "owner": "lusca.lusca",
         "license_key": "M9XA-2FPL-K8WQ-3ZD7",
@@ -458,13 +451,6 @@
         "name_server": "RecomeçoZ",
         "owner": "nunesdev.",
         "license_key": "WQ1E-RT2Y-UI3O-PA4S",
-        "is_monthly": 0,
-        "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "TEST 2",
-        "owner": "Sparda",
-        "license_key": "V9D4-S8RT-FZSH-NBTK",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
     },
