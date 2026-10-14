@@ -491,5 +491,12 @@
         "license_key": "YTXX-K466-AEK7-VXZE",
         "is_monthly": 1,
         "date_expired": "13/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "kelvin4859",
+        "license_key": "483D-DLYQ-95UQ-AJYK",
+        "is_monthly": 1,
+        "date_expired": "13/11/2026"
     }
 ]
