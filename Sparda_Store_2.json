@@ -484,5 +484,12 @@
         "license_key": "LAN8-GEXA-UXGP-626J",
         "is_monthly": 1,
         "date_expired": "10/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "gerentedaboc",
+        "license_key": "YTXX-K466-AEK7-VXZE",
+        "is_monthly": 1,
+        "date_expired": "13/11/2026"
     }
 ]
