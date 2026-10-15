@@ -460,5 +460,12 @@
         "license_key": "G8RS-KQNP-QTGT-9N62",
         "is_monthly": 0,
         "date_expired": "08/10/2026"
+    },
+    {
+        "name_server": "InsaneZ 2",
+        "owner": "gbmz_98",
+        "license_key": "MU4S-FL95-88ZU-4P89",
+        "is_monthly": 1,
+        "date_expired": "14/11/2026"
     }
 ]
