@@ -385,13 +385,6 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "InsaneZ",
-        "owner": "gbmz_98",
-        "license_key": "O1I2-U3Y4-T5R6-E7W8",
-        "is_monthly": 1,
-        "date_expired": "09/10/2026"
-    },
-    {
         "name_server": "ShadowHunter",
         "owner": "mariepopis",
         "license_key": "X2Z3-A4Q5-W6S7-E8D9",
@@ -460,12 +453,5 @@
         "license_key": "G8RS-KQNP-QTGT-9N62",
         "is_monthly": 0,
         "date_expired": "08/10/2026"
-    },
-    {
-        "name_server": "InsaneZ",
-        "owner": "gbmz_98",
-        "license_key": "MU4S-FL95-88ZU-4P89",
-        "is_monthly": 1,
-        "date_expired": "14/11/2026"
     }
 ]
