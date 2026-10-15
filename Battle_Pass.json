@@ -159,5 +159,12 @@
         "license_key": "8F2A-K9XQ-3MPL-7ZDW",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
+    },
+    {
+        "name_server": "O Refúgio",
+        "owner": ".moraes00",
+        "license_key": "8ZDW-3KQL-FPA2-MX87",
+        "is_monthly": 0,
+        "date_expired": "15/10/2026"
     }
 ]
