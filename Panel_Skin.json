@@ -271,5 +271,12 @@
         "license_key": "O1I2-U3Y4-T5R6-E7W8",
         "is_monthly": 1,
         "date_expired": "14/11/2026"
+    },
+    {
+        "name_server": "Impuros",
+        "owner": "rato_russo900",
+        "license_key": "3E4R-5T6Y-7U8I-9OPA",
+        "is_monthly": 1,
+        "date_expired": "14/11/2026"
     }
 ]
