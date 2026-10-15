@@ -505,12 +505,5 @@
         "license_key": "8ZDW-3KQL-FPA2-MX87",
         "is_monthly": 0,
         "date_expired": "15/10/2026"
-    },
-    {
-        "name_server": "SPARDA 2",
-        "owner": "devsparda",
-        "license_key": "46KA-73Y9-3BEF-Y3E2",
-        "is_monthly": 1,
-        "date_expired": "14/11/2026"
     }
 ]
