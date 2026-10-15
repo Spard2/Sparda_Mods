@@ -327,5 +327,12 @@
         "license_key": "TEST-RENEW-KEY-9999",
         "is_monthly": 1,
         "date_expired": "14/12/2026"
+    },
+    {
+        "name_server": "ElUltimoRefúgio",
+        "owner": "Cliente-5809",
+        "license_key": "KZSS-XS34-E8F4-YSUX",
+        "is_monthly": 0,
+        "date_expired": "15/10/2026"
     }
 ]
