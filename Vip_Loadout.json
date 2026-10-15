@@ -229,5 +229,12 @@
         "license_key": "WQ1E-RT2Y-UI3O-PA4S",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
+    },
+    {
+        "name_server": "ElUltimoRefúgio",
+        "owner": "Cliente-5809",
+        "license_key": "KZSS-XS34-E8F4-YSUX",
+        "is_monthly": 0,
+        "date_expired": "15/10/2026"
     }
 ]
