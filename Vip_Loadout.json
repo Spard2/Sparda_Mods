@@ -236,5 +236,12 @@
         "license_key": "KZSS-XS34-E8F4-YSUX",
         "is_monthly": 0,
         "date_expired": "15/10/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "moisespaivab",
+        "license_key": "E2SE-A7AS-4UNB-WH2C",
+        "is_monthly": 1,
+        "date_expired": "15/11/2026"
     }
 ]
