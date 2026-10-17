@@ -460,5 +460,12 @@
         "license_key": "9ERM-EQXE-L5RX-NBP7",
         "is_monthly": 0,
         "date_expired": "17/10/2026"
+    },
+    {
+        "name_server": "EXILIOZ",
+        "owner": ".mambanegra.",
+        "license_key": "GUY7-V3BP-2GVZ-BM5H",
+        "is_monthly": 0,
+        "date_expired": "17/10/2026"
     }
 ]
