@@ -159,5 +159,12 @@
         "license_key": "8ZDW-3KQL-FPA2-MX87",
         "is_monthly": 0,
         "date_expired": "15/10/2026"
+    },
+    {
+        "name_server": "EXILIOZ",
+        "owner": "king.killer",
+        "license_key": "9ERM-EQXE-L5RX-NBP7",
+        "is_monthly": 0,
+        "date_expired": "17/10/2026"
     }
 ]
