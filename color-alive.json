@@ -159,5 +159,12 @@
         "license_key": "R3MJ-MSXX-KEK9-ZK9N",
         "is_monthly": 0,
         "date_expired": "16/10/2026"
+    },
+    {
+        "name_server": "ORDEMZ",
+        "owner": "admordemz",
+        "license_key": "KQL8-3ZDW-MX97-FPA4",
+        "is_monthly": 0,
+        "date_expired": "18/10/2026"
     }
 ]
