@@ -68,5 +68,12 @@
         "license_key": "M9XA-2FPL-K8WQ-3ZD7",
         "is_monthly": 1,
         "date_expired": "30/10/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "unicorniosuicida",
+        "license_key": "MEH7-C2Q9-64A7-Y762",
+        "is_monthly": 0,
+        "date_expired": "19/10/2026"
     }
 ]
