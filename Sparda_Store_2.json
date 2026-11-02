@@ -500,5 +500,12 @@
         "license_key": "YVYV-B6BT-52XE-6XD3",
         "is_monthly": 1,
         "date_expired": "25/11/2026"
+    },
+    {
+        "name_server": "groupz",
+        "owner": "felipeh8230",
+        "license_key": "zdwj-G4R2-5M75-z1NO",
+        "is_monthly": 1,
+        "date_expired": "14/11/2026"
     }
 ]
