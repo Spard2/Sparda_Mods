@@ -1,12 +1,5 @@
 [
     {
-        "name_server": "Warpath",
-        "owner": "__linux__",
-        "license_key": "MX97-8ZDW-3KQL-FPA2",
-        "is_monthly": 0,
-        "date_expired": "11/10/2026"
-    },
-    {
         "name_server": "ORDEMZ",
         "owner": "admordemz",
         "license_key": "KQL8-3ZDW-MX97-FPA4",
