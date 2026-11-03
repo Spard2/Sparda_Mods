@@ -131,19 +131,5 @@
         "license_key": "KZSS-XS34-E8F4-YSUX",
         "is_monthly": 0,
         "date_expired": "15/10/2026"
-    },
-    {
-        "name_server": "SPARDA",
-        "owner": "unicorniosuicida",
-        "license_key": "MEH7-C2Q9-64A7-Y762",
-        "is_monthly": 0,
-        "date_expired": "19/10/2026"
-    },
-    {
-        "name_server": "SPARDA",
-        "owner": "thoti_s",
-        "license_key": "XDKR-5PGP-YEJB-PELQ",
-        "is_monthly": 0,
-        "date_expired": "23/10/2026"
     }
 ]

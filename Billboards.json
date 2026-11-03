@@ -35,13 +35,6 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "DANONINHO Z",
-        "owner": "Sparda",
-        "license_key": "8J7K-6L5M-4N3B-2V1C",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "Alfa",
         "owner": "Kellar",
         "license_key": "2Z3X-4C5V-6B7N-8M9A",
@@ -75,13 +68,6 @@
         "license_key": "T7Y2-U8I3-O4P5-A6S9",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "roundz",
-        "owner": "Sparda",
-        "license_key": "P1O2-I3U4-Y5T6-R7E8",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "Raccoon",

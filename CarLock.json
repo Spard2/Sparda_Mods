@@ -49,25 +49,11 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "O REFUGIO",
-        "owner": "Sparda",
-        "license_key": "FPA2-KQL8-3ZDW-MX97",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "ORDEMZ",
         "owner": "admordemz",
         "license_key": "KQL8-3ZDW-MX97-FPA4",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "ZonaZ",
-        "owner": "Sparda",
-        "license_key": "ZDW8-MX97-KQL3-FPA5",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "ArenaZ",
