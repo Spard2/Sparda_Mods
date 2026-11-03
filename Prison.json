@@ -14,13 +14,6 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "O REFUGIO",
-        "owner": "Sparda",
-        "license_key": "FPA2-KQL8-3ZDW-MX97",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "Warpath",
         "owner": "__linux__",
         "license_key": "MX97-8ZDW-3KQL-FPA2",
@@ -35,25 +28,11 @@
         "date_expired": "21/10/2026"
     },
     {
-        "name_server": "DayZ Apocalypse",
-        "owner": "Sparda",
-        "license_key": "97MX-ZDW8-KQL3-FPA7",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "Ilords",
         "owner": "rafa4237",
         "license_key": "ZY3W-7U6T-5R4Q-3P2O",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "DANONINHO Z",
-        "owner": "Sparda",
-        "license_key": "8J7K-6L5M-4N3B-2V1C",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "RedZoneZ",
@@ -75,13 +54,6 @@
         "license_key": "T7Y2-U8I3-O4P5-A6S9",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "roundz",
-        "owner": "Sparda",
-        "license_key": "P1O2-I3U4-Y5T6-R7E8",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "SAVAGE.PRO",
@@ -145,12 +117,5 @@
         "license_key": "VZ7W-4BZ8-WJZK-UVR2",
         "is_monthly": 0,
         "date_expired": "22/10/2026"
-    },
-    {
-        "name_server": "SPARDA",
-        "owner": "thoti_s",
-        "license_key": "XDKR-5PGP-YEJB-PELQ",
-        "is_monthly": 0,
-        "date_expired": "23/10/2026"
     }
 ]

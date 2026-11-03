@@ -56,13 +56,6 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "O REFUGIO",
-        "owner": "Sparda",
-        "license_key": "FPA2-KQL8-3ZDW-MX97",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "CRAWZ",
         "owner": ".moraes00",
         "license_key": "8ZDW-3KQL-FPA2-MX87",
@@ -77,25 +70,11 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "ZonaZ",
-        "owner": "Sparda",
-        "license_key": "ZDW8-MX97-KQL3-FPA5",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "ArenaZ",
         "owner": "mcgambr",
         "license_key": "QL83-MX97-ZDW8-FPA6",
         "is_monthly": 0,
         "date_expired": "21/10/2026"
-    },
-    {
-        "name_server": "DayZ Apocalypse",
-        "owner": "Sparda",
-        "license_key": "97MX-ZDW8-KQL3-FPA7",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "IDOSOZ",
@@ -203,13 +182,6 @@
         "date_expired": "11/10/2026"
     },
     {
-        "name_server": "DANONINHO Z",
-        "owner": "Sparda",
-        "license_key": "8J7K-6L5M-4N3B-2V1C",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "ProjetoZ",
         "owner": "kellyregis",
         "license_key": "7Q6W-5E4R-3T2Y-1U0I",
@@ -287,13 +259,6 @@
         "date_expired": "20/11/2026"
     },
     {
-        "name_server": "roundz",
-        "owner": "Sparda",
-        "license_key": "P1O2-I3U4-Y5T6-R7E8",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
-    },
-    {
         "name_server": "Death Zone",
         "owner": "cruz4536",
         "license_key": "Z8X1-C2V3-B4N5-M6Q7",
@@ -334,13 +299,6 @@
         "license_key": "E9R8-T7Y6-U5I4-O3P2",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "XineLeiros",
-        "owner": "Sparda",
-        "license_key": "V1B2-N3M4-K5J6-H7G8",
-        "is_monthly": 0,
-        "date_expired": "06/10/2026"
     },
     {
         "name_server": "[CTF]",
