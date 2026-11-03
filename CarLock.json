@@ -299,12 +299,5 @@
         "license_key": "8ZDW-3KQL-FPA2-MX87",
         "is_monthly": 0,
         "date_expired": "02/11/2026"
-    },
-    {
-        "name_server": "ServidorTesteRenovacao",
-        "owner": "999999999999999999",
-        "license_key": "TEST-RENEW-KEY-9999",
-        "is_monthly": 1,
-        "date_expired": "14/12/2026"
     }
 ]
