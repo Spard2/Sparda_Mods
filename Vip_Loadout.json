@@ -12,5 +12,12 @@
         "license_key": "9ZDW-2FP7-K8QL-3MXA",
         "is_monthly": 0,
         "date_expired": "03/11/2026"
+    },
+    {
+        "name_server": "CRAWZ",
+        "owner": ".moraes00",
+        "license_key": "8ZDW-3KQL-FPA2-MX87",
+        "is_monthly": 0,
+        "date_expired": "03/11/2026"
     }
 ]
