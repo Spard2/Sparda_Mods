@@ -257,12 +257,5 @@
         "license_key": "P1O2-I3U4-Y5T6-R7E9",
         "is_monthly": 0,
         "date_expired": "11/10/2026"
-    },
-    {
-        "name_server": "Cidadela",
-        "owner": "gomess1",
-        "license_key": "A74y-Cq5R-czr5-fjul",
-        "is_monthly": 1,
-        "date_expired": "02/12/2026"
     }
 ]
