@@ -61,5 +61,12 @@
         "license_key": "zdwj-G4R2-5M75-z1NO",
         "is_monthly": 1,
         "date_expired": "14/11/2026"
+    },
+    {
+        "name_server": "MasterZ",
+        "owner": "alemao1133",
+        "license_key": "RF4T-GB21-NU7M-1KOL",
+        "is_monthly": 0,
+        "date_expired": "04/11/2026"
     }
 ]
