@@ -68,5 +68,12 @@
         "license_key": "RF4T-GB21-NU7M-1KOL",
         "is_monthly": 0,
         "date_expired": "04/11/2026"
+    },
+    {
+        "name_server": "The Last Day",
+        "owner": "beto1814",
+        "license_key": "K8QL-3ZDW-7FPA-2MX9",
+        "is_monthly": 0,
+        "date_expired": "04/11/2026"
     }
 ]
