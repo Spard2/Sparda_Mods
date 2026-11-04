@@ -187,5 +187,12 @@
         "license_key": "KZSS-XS34-E8F4-YSUX",
         "is_monthly": 0,
         "date_expired": "04/11/2026"
+    },
+    {
+        "name_server": "Groupz",
+        "owner": "felipeh8230",
+        "license_key": "zdwj-G4R2-5M75-z1NO",
+        "is_monthly": 0,
+        "date_expired": "04/11/2026"
     }
 ]
