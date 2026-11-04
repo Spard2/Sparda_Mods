@@ -124,5 +124,12 @@
         "license_key": "VZ7W-4BZ8-WJZK-UVR2",
         "is_monthly": 0,
         "date_expired": "03/11/2026"
+    },
+    {
+        "name_server": "NO NAME",
+        "owner": "thoti_s",
+        "license_key": "XDKR-5PGP-YEJB-PELQ",
+        "is_monthly": 0,
+        "date_expired": "04/11/2026"
     }
 ]
