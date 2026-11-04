@@ -89,5 +89,12 @@
         "license_key": "VZ7W-4BZ8-WJZK-UVR2",
         "is_monthly": 0,
         "date_expired": "03/11/2026"
+    },
+    {
+        "name_server": "RedZoneZ",
+        "owner": "jaques2024",
+        "license_key": "9L8K-7J6H-5G4F-3D2S",
+        "is_monthly": 0,
+        "date_expired": "04/11/2026"
     }
 ]
