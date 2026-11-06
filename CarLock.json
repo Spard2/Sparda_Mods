@@ -222,5 +222,12 @@
         "license_key": "XDKR-5PGP-YEJB-PELQ",
         "is_monthly": 0,
         "date_expired": "04/11/2026"
+    },
+    {
+        "name_server": "BRDEADZONE",
+        "owner": "kelvin4859",
+        "license_key": "YJQ2-A75L-NYAS-YSJD",
+        "is_monthly": 1,
+        "date_expired": "12/11/2026"
     }
 ]
