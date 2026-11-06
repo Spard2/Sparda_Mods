@@ -173,5 +173,12 @@
         "license_key": "VZ7W-4BZ8-WJZK-UVR2",
         "is_monthly": 0,
         "date_expired": "03/11/2026"
+    },
+    {
+        "name_server": "SEM NOME",
+        "owner": "Cliente-9093",
+        "license_key": "XX2Q-3VPM-BPS8-9FDU",
+        "is_monthly": 0,
+        "date_expired": "06/11/2026"
     }
 ]
