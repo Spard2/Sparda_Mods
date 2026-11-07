@@ -306,5 +306,12 @@
         "license_key": "M9XA-2FPL-K8WQ-3ZD7",
         "is_monthly": 0,
         "date_expired": "03/11/2026"
+    },
+    {
+        "name_server": "Dead Zone",
+        "owner": "kelvin4859",
+        "license_key": "483D-DLYQ-95UQ-AJYK",
+        "is_monthly": 1,
+        "date_expired": "06/12/2026"
     }
 ]
