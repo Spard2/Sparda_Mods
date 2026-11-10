@@ -271,5 +271,12 @@
         "license_key": "XDKR-5PGP-YEJB-PELQ",
         "is_monthly": 0,
         "date_expired": "04/11/2026"
+    },
+    {
+        "name_server": "SobreviventeZ",
+        "owner": "niivlek.",
+        "license_key": "NTR2-67BK-UEA4-LTPX",
+        "is_monthly": 0,
+        "date_expired": "10/11/2026"
     }
 ]
