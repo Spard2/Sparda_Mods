@@ -472,5 +472,12 @@
         "license_key": "NTR2-67BK-UEA4-LTPX",
         "is_monthly": 0,
         "date_expired": "10/11/2026"
+    },
+    {
+        "name_server": "SEM NOME",
+        "owner": "jsjoga",
+        "license_key": "WL35-CR46-H8WY-PEA9",
+        "is_monthly": 0,
+        "date_expired": "11/11/2026"
     }
 ]
