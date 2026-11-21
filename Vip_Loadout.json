@@ -89,5 +89,12 @@
         "license_key": "NTR2-67BK-UEA4-LTPX",
         "is_monthly": 0,
         "date_expired": "10/11/2026"
+    },
+    {
+        "name_server": "tete Server",
+        "owner": "vynny.silva",
+        "license_key": "ZAQ1-XSW2-CDE3-VFR4",
+        "is_monthly": 0,
+        "date_expired": "20/11/2026"
     }
 ]
