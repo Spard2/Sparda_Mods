@@ -222,5 +222,12 @@
         "license_key": "483D-DLYQ-95UQ-AJYK",
         "is_monthly": 1,
         "date_expired": "12/12/2026"
+    },
+    {
+        "name_server": "ZonaZ",
+        "owner": "coyot0379",
+        "license_key": "SLfb-D1QC-LlT6-Er56",
+        "is_monthly": 0,
+        "date_expired": "21/11/2026"
     }
 ]
