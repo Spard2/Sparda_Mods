@@ -40,5 +40,12 @@
         "license_key": "XDKR-5PGP-YEJB-PELQ",
         "is_monthly": 0,
         "date_expired": "04/11/2026"
+    },
+    {
+        "name_server": "ZonaZ",
+        "owner": "coyot0379",
+        "license_key": "SLfb-D1QC-LlT6-Er56",
+        "is_monthly": 0,
+        "date_expired": "21/11/2026"
     }
 ]
