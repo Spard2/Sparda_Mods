@@ -180,5 +180,12 @@
         "license_key": "XX2Q-3VPM-BPS8-9FDU",
         "is_monthly": 0,
         "date_expired": "06/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "mysterious_hummingbird_75616",
+        "license_key": "8LWR-PKWB-YMPV-YJUG",
+        "is_monthly": 0,
+        "date_expired": "06/12/2026"
     }
 ]
