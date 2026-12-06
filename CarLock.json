@@ -229,5 +229,12 @@
         "license_key": "SLfb-D1QC-LlT6-Er56",
         "is_monthly": 0,
         "date_expired": "21/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "mysterious_hummingbird_75616",
+        "license_key": "8SXT-K32Z-H8MB-A4WK",
+        "is_monthly": 1,
+        "date_expired": "05/01/2027"
     }
 ]
