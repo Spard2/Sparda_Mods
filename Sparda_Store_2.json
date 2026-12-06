@@ -451,5 +451,12 @@
         "license_key": "WL35-CR46-H8WY-PEA9",
         "is_monthly": 0,
         "date_expired": "11/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "mysterious_hummingbird_75616",
+        "license_key": "EHKA-P38U-T7BP-V6BX",
+        "is_monthly": 1,
+        "date_expired": "05/01/2027"
     }
 ]
