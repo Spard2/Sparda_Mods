@@ -89,5 +89,12 @@
         "license_key": "ZAQ1-XSW2-CDE3-VFR4",
         "is_monthly": 0,
         "date_expired": "20/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "mysterious_hummingbird_75616",
+        "license_key": "DMX9-6JCL-DAWW-QQ62",
+        "is_monthly": 1,
+        "date_expired": "05/01/2027"
     }
 ]
