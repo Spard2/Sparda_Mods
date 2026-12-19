@@ -404,5 +404,12 @@
         "license_key": "NTR2-67BK-UEA4-LTPX",
         "is_monthly": 0,
         "date_expired": "24/11/2026"
+    },
+    {
+        "name_server": "SPARDA",
+        "owner": "mysterious_hummingbird_75616",
+        "license_key": "J8H6-QAWK-KCFV-A82W",
+        "is_monthly": 1,
+        "date_expired": "17/01/2027"
     }
 ]
