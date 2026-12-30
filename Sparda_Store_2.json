@@ -331,7 +331,9 @@
     {
         "name_server": "0742",
         "owner": "brave_quokka_40018",
-        "license_key": "TCaI-VvYi-CaQa-HTy9"
+        "license_key": "TCaI-VvYi-CaQa-HTy9",
+        "is_monthly": 0,
+        "date_expired": "03/11/2026"
     },
     {
         "name_server": "SETORZ",
